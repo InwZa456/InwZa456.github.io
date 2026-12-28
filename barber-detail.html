@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barber & Co. | Wachirawit Nookhao</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav container"><a class="brand" href="index.html"><span
+                    class="brand-mark">WN</span><span>Wachirawit<span class="muted">.dev</span></span></a>
+            <div class="nav-links"><a href="index.html#projects">← กลับไปหน้า Projects</a></div>
+        </nav>
+    </header>
+    <main class="detail-page">
+        <section class="detail-hero container"><a class="back-link" href="index.html#projects">← All Projects</a>
+            <p class="overline">01 / WEB APPLICATION · AI INTEGRATION</p>
+            <h1>Barber & Co.</h1>
+            <p class="detail-lead">ระบบบริหารจัดการร้านตัดผม พร้อมระบบวิเคราะห์รูปหน้าและแนะนำทรงผมโดยใช้ MediaPipe Face
+                Landmarker</p>
+            <div class="tag-list large">
+                <span>PHP</span><span>JavaScript</span><span>MySQL</span><span>MediaPipe</span><span>HTML / CSS</span>
+            </div>
+            <div class="detail-shot"><img src="assets/img/barber-home.webp" alt="หน้าแรกฝั่งลูกค้า" loading="lazy">
+            </div>
+        </section>
+        <section class="section container detail-content">
+            <div class="detail-main">
+                <div class="detail-block">
+                    <p class="overline">01 / OVERVIEW</p>
+                    <h2>Project Overview</h2>
+                    <p>Barber & Co. เป็นเว็บแอปพลิเคชันสำหรับธุรกิจร้านตัดผม
+                        แบ่งการใช้งานเป็นฝั่งลูกค้าและฝั่งผู้ดูแลระบบ ลูกค้าสามารถดูบริการ วิเคราะห์รูปหน้า เลือกทรงผม
+                        และจองคิว ส่วนผู้ดูแลสามารถจัดการคิว บริการ ช่าง และข้อมูลผลงานของร้านได้
+                        รายละเอียดนี้อ้างอิงจากไฟล์ Source Code และ README ของโปรเจกต์ที่ได้รับ</p>
+                </div>
+                <div class="detail-block">
+                    <p class="overline">02 / PROBLEM & SOLUTION</p>
+                    <h2>Problems & Solutions</h2>
+                    <div class="solution-grid">
+                        <div class="solution-card">
+                            <h3>การจองคิวผ่านเว็บไซต์</h3>
+                            <p>รวบรวมขั้นตอนการเลือกบริการ ช่าง วันและเวลาที่ต้องการไว้ในระบบเดียว
+                                ลดการประสานงานด้วยตนเอง</p>
+                        </div>
+                        <div class="solution-card">
+                            <h3>การเลือกทรงผม</h3>
+                            <p>ใช้ผลการจำแนกรูปหน้าเพื่อกรองทรงผมที่เหมาะสมจากข้อมูลในระบบ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="detail-block"><h2>ส่วนที่ผมรับผิดชอบ</h2><ul><li>พัฒนาระบบสำหรับลูกค้าและผู้ดูแลระบบ</li><li>ระบบสมาชิก การจองคิว และจัดการข้อมูลบริการ</li><li>พัฒนาฟีเจอร์วิเคราะห์รูปหน้าด้วย MediaPipe เพื่อแนะนำทรงผมที่เหมาะสม</li></ul></div><div class="detail-block">
+                    <p class="overline">03 / KEY FEATURES</p>
+                    <h2>Core Features</h2>
+                    <div class="feature-list">
+                        <div class="feature-item"><span class="feature-check">↗</span>
+                            <div>
+                                <h3>Face Shape Analysis</h3>
+                                <p>ใช้ MediaPipe Face Landmarker วิเคราะห์จุดสำคัญบนใบหน้าและจำแนกเป็น Oval, Round,
+                                    Square, Heart และ Oblong</p>
+                            </div>
+                        </div>
+                        <div class="feature-item"><span class="feature-check">↗</span>
+                            <div>
+                                <h3>Hairstyle Recommendation</h3>
+                                <p>ดึงทรงผมจากฐานข้อมูลโดยพิจารณาค่า suitable_face_shapes</p>
+                            </div>
+                        </div>
+                        <div class="feature-item"><span class="feature-check">↗</span>
+                            <div>
+                                <h3>Booking Management</h3>
+                                <p>เลือกบริการ ช่าง วันและเวลา พร้อมดูข้อมูลการจอง</p>
+                            </div>
+                        </div>
+                        <div class="feature-item"><span class="feature-check">↗</span>
+                            <div>
+                                <h3>Admin Management</h3>
+                                <p>มีหน้า Dashboard, Queue, Services, Staff, Gallery และ Reports</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="detail-block">
+                    <h2>ภาพหน้าจอจากระบบ</h2>
+                    <div class="shot-grid">
+                        <figure><a href="assets/img/barber-scan.webp" target="_blank"><img
+                                    src="assets/img/barber-scan.webp" alt="วิเคราะห์รูปหน้าเพื่อแนะนำทรงผม"
+                                    loading="lazy"></a>
+                            <figcaption>วิเคราะห์รูปหน้าเพื่อแนะนำทรงผม</figcaption>
+                        </figure>
+                        <figure><a href="assets/img/barber-booking.webp" target="_blank"><img
+                                    src="assets/img/barber-booking.webp" alt="จองคิว เลือกบริการและช่าง"
+                                    loading="lazy"></a>
+                            <figcaption>จองคิว เลือกบริการและช่าง</figcaption>
+                        </figure>
+                        <figure><a href="assets/img/barber-dashboard.webp" target="_blank"><img
+                                    src="assets/img/barber-dashboard.webp" alt="แดชบอร์ดผู้ดูแล" loading="lazy"></a>
+                            <figcaption>แดชบอร์ดผู้ดูแล</figcaption>
+                        </figure>
+                        <figure><a href="assets/img/barber-queue.webp" target="_blank"><img
+                                    src="assets/img/barber-queue.webp" alt="จัดการคิวตามสถานะ" loading="lazy"></a>
+                            <figcaption>จัดการคิวตามสถานะ</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <div class="detail-block">
+                    <p class="overline">04 / IMPLEMENTATION</p>
+                    <h2>Technical Highlights</h2>
+                    <ul class="bullet-list">
+                        <li>วิเคราะห์ใบหน้าด้วย MediaPipe Face Landmarker ภายในเบราว์เซอร์</li>
+                        <li>ใช้ JavaScript สำหรับประมวลผลและเชื่อมโยงหน้าจอ</li>
+                        <li>ใช้ PHP API และ MySQL ในชุด XAMPP edition ตาม README</li>
+                        <li>มีเอกสาร schema และ migration สำหรับโครงสร้างข้อมูล</li>
+                    </ul>
+                </div>
+                <div class="detail-block">
+                    <p class="overline">05 / LEARNINGS</p>
+                    <h2>What I Learned</h2>
+                    <p>ได้ฝึกออกแบบการทำงานของระบบที่มีผู้ใช้หลายบทบาท การเชื่อมโยงข้อมูลการจองกับบริการและช่าง
+                        การนำโมเดลตรวจจับใบหน้ามาประยุกต์ใช้ และการแยกส่วน Frontend, API และฐานข้อมูล</p>
+                </div>
+            </div>
+            <aside class="detail-sidebar">
+                <div class="side-card"><span>PROJECT TYPE</span><strong>Web Application</strong><span>TECH STACK</span>
+                    <div class="tag-list">
+                        <span>PHP</span><span>JavaScript</span><span>MySQL</span><span>MediaPipe</span><span>HTML /
+                            CSS</span></div><span>MY ROLE</span><strong>Design & Development</strong><span>PROJECT
+                        STATUS</span><strong>Academic / Portfolio Project</strong>
+                </div>
+                <div class="side-card"><span>QUICK LINKS</span><a href="https://github.com/InwZa456"
+                        target="_blank">GitHub Profile ↗</a></div>
+                <div class="side-card note-card"><strong>Portfolio note</strong>
+                    <p>Skin undertone เป็นการประมาณจากสี Pixel บริเวณแก้ม ส่วน Hair Texture และ Hair Density
+                        ให้ผู้ใช้ระบุเอง และคำแนะนำความยาว/การแสกผมเป็น Rule-based ไม่ใช่ผล AI จากภาพ</p>
+                </div>
+            </aside>
+        </section>
+    </main>
+    <footer class="footer container"><a href="index.html">© 2026 Wachirawit Nookhao</a><a
+            href="https://github.com/InwZa456" target="_blank">GitHub ↗</a></footer>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
